@@ -1,0 +1,489 @@
+/* ====== Font ====== */
+
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Playwrite+AU+QLD:wght@100..400&display=swap');
+
+/* ====== Common Style ====== */
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Playwrite AU QLD" , cursive;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ====== Header ====== */
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 75px;
+    position: fixed;
+    top: 0;
+    z-index: 9999;
+    width: 100%;
+    background-color: #f9f9f9;
+    box-shadow: 2px 5px 10px rgba(0, 0, 0, 0.3);
+    padding: 0 80px;
+}
+
+.header-content-logo {
+    display: flex;
+    align-items: center;
+    width: 40%;
+}
+
+.header-content-logo img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.header-content-pages {
+    width: 25%;
+}
+
+.header-content-pages ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header-content-pages ul li a , 
+.mid-season-btn {
+    display: block;
+    border: 2px solid #ffe11a;
+    color: black;
+    padding: 7px 15px;
+    transition: all 0.5s ease-in-out;
+}
+
+.header-content-pages ul li a:hover , 
+.mid-season-btn:hover {
+    background-color: #ffe11a;
+    color: #f9f9f9;
+    box-shadow: 2px 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* ====== Home ====== */
+
+.home {
+    position: relative;
+    top: 75px;
+    height: 100vh;
+    background-image: url(../Images/home.jpg);
+    background-size: cover;
+    padding: 40px;
+}
+
+.home-content {
+    width: 40%;
+}
+
+.home-content * {
+    color: #f9f9f9;
+}
+
+.home-content h3 , .home-content h1 {
+    font-family: "Luckiest Guy" , cursive;
+}
+
+.home-content h3 {
+    font-size: 1.8rem;
+}
+
+.home-content h1 {
+    font-size: 5rem;
+    color: #f9f29b;
+}
+
+.home-content p {
+    font-size: 2.8rem;
+}
+
+.home-content span {
+    letter-spacing: 1px;
+}
+
+.home-content span a {
+    color: #f9f29b;
+}
+
+.home-history {
+    position: absolute;
+    bottom: 80px;
+    right: 50px;
+    color: #f9f9f9;
+    font-size: 6rem;
+    font-weight: 900;
+}
+
+.mid-season {
+    width: 50%;
+    height: 250px;
+    background-color: #f9f9f9;
+    box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.3);
+    position: absolute;
+    bottom: -150px;
+    left: 25%;
+    text-align: center;
+    padding: 65px;
+}
+
+.mid-season h3 {
+    font-size: 1.5rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.mid-season a {
+    width: 32%;
+    margin: 0 auto;
+    margin-top: 10px;
+}
+
+/* ====== Brands ====== */
+
+.brands {
+    position: relative;
+    top: 320px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.brands img {
+    scale: 0.9;
+}
+
+/* ====== Fation ====== */
+
+.fashion {
+    position: relative;
+    top: 450px;
+    padding: 50px;
+    left: 8%;
+}
+
+.fashion-items {
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 50px;
+}
+
+.item img {
+    width: 70%;
+}
+
+.item h4 {
+    font-size: 1.4rem;
+}
+
+#to-large , #to-large2 {
+    width: 81%;
+}
+
+/* ====== Shopping Tips ====== */
+
+.tips {
+    position: relative;
+    top: 450px;
+    width: 100%;
+    height: 240px;
+    background-color: #ffe11a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tips h3 {
+    font-size: 3rem;
+    width: 70%;
+    text-align: center;
+}
+
+/* ====== women`s products ====== */
+
+.w-products {
+    position: relative;
+    top: 500px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.large-product {
+    height: 450px;
+    width: 500px;
+    background-image: url(../Images/2_girls.jpg);
+    background-size: cover;
+    background-position: 65.94% 50%;
+    position: relative;
+}
+
+.right-w-products .large-product {
+    background-image: url(../Images/1_girl.jpg);
+    height: 600px;
+}
+
+.item-large-product {
+    width: 80%;
+    height: 205px;
+    background-color: #f9f9f9;
+    text-align: center;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50% , -50%);
+}
+
+.right-w-products .large-product .item-large-product {
+    padding-top: 20px;
+}
+
+.item-large-product h3 {
+    font-size: 1.5rem;
+    width: 60%;
+    margin: 20px auto;
+    letter-spacing: 1px;
+}
+
+.item-large-product a {
+    width: 40%;
+    margin: 0 auto;
+    font-size: 1.1rem;
+}
+
+.small-products {
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.small-products img {
+    width: 200px;
+}
+
+.left-w-products .left-img {
+    margin-top: 150px;
+    height: 40%;
+}
+
+.left-w-products .right-img {
+    height: 40%;
+    margin-top: 30px;
+}
+
+.small-products p {
+    margin: 15px 0;
+    font-size: 1.5rem;
+    font-weight: 900;
+}
+
+.small-products span {
+    font-size: 0.8rem;
+}
+
+/* ====== Featured ====== */
+
+.featured {
+    top: 650px;
+    background-image: url(../Images/featured.jpeg);
+}
+
+/* ====== Featured Products ====== */
+
+.f-products {
+    top: 820px;
+}
+
+.f-products .large-product {
+    background-image: url(../Images/featured1.jpeg);
+}
+
+.f-products .item-large-product h3 {
+    margin-top: 40px;
+}
+
+.f-products .left-img ,
+.f-products .right-img {
+    height: 380px;
+    width: 90%;
+    margin-top: 30px;
+}
+
+.f-products .right-w-products .small-products {
+    justify-content: space-between;
+    align-items: center;
+}
+
+.f-products .right-w-products img {
+    width: 260px;
+    height: 50%;
+}
+
+.f-products .right-w-products .large-product {
+    height: 450px;
+    background-image: url(../Images/featured6.jpeg);
+}
+
+.f-products .right-w-products .item-large-product h3 {
+    margin-top: 17px;
+}
+
+/* ====== Contact Me ====== */
+
+.contact {
+    position: relative;
+    top: 950px;
+    height: 90vh;
+    background-image: url(../Images/contact.jpg);
+    background-size: cover;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.contact-main {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    width: 70%;
+    text-align: center;
+}
+
+.contact-main p {
+    font-size: 3rem;
+    color: #f9f9f9;
+    font-family: "Luckiest Guy" , cursive;
+    margin-bottom: 30px;
+}
+
+.contact-main input {
+    height: 50px;
+    padding-left: 10px;
+    font-family: "Luckiest Guy" , cursive;
+    font-weight: 100;
+    letter-spacing: 1px;
+    width: 60%;
+    border: 0;
+}
+
+#contact-main-btn {
+    width: 15%;
+    background-color: #f9f29b;
+    padding: 0;
+    cursor: pointer;
+    color: #333;
+    transition: all 0.5s ease-in-out;
+}
+
+#contact-main-btn:hover {
+    background-color: #eede73;
+    color: black;
+}
+
+.contact-main span {
+    display: inline-block;
+    margin-top: 30px;
+    width: 50%;
+    color: #f9f9f9;
+    letter-spacing: 1px;
+}
+
+.contact-main span a {
+    color: #f9f29b;
+}
+
+/* ====== Footer ====== */
+
+footer {
+    position: relative;
+    top: 900px;
+    color: #fefefe;
+    background: #333;
+    margin-top: 10%;
+    padding: 20px 0;
+}
+
+.footer-content {
+    display: flex;
+    width: 90%;
+    margin: 1% auto 3%;
+    justify-content: space-between;
+}
+
+.item-footer {
+    width: 23%;
+}
+
+.item-footer img {
+    width: 50%;
+    border-radius: 50%;
+}
+
+.item-footer p {
+    color: #ddd;
+}
+
+.center {
+    text-align: center;
+}
+
+.item-footer h3 {
+    text-transform: capitalize;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.item-footer ul {
+    list-style: none;
+}
+
+.item-footer ul li a {
+    text-decoration: none;
+    color: #ddd;
+    display: block;
+}
+
+.item-footer div {
+    margin: 2% 0;
+}
+
+.item-footer div span {
+    color: #ddd;
+    margin-left: 1%;
+}
+
+.social-media {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    height: 40%;
+    margin-left: 1%;
+}
+
+footer hr {
+    width: 96%;
+    margin: 0 auto;
+}
+
+.copy-right {
+    text-align: center;
+    margin-top: 2%;
+    font-size: x-large;
+    font-weight: 700;
+}
